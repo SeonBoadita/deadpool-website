@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "src": "src/assets/images/card/01.jpeg",
+        "alt": "Card 1",
+        "rotate": -5
+    },
+    {
+        "id": 2,
+        "src": "src/assets/images/card/02.jpeg",
+        "alt": "Card 2",
+        "rotate": 5
+    },
+    {
+        "id": 3,
+        "src": "src/assets/images/card/03.jpeg",
+        "alt": "Card 3",
+        "rotate": -10
+    },
+    {
+        "id": 4,
+        "src": "src/assets/images/card/04.jpeg",
+        "alt": "Card 4",
+        "rotate": 10
+    },
+    {
+        "id": 5,
+        "src": "src/assets/images/card/05.jpeg",
+        "alt": "Card 5",
+        "rotate": -15
+    },
+    {
+        "id": 6,
+        "src": "src/assets/images/card/06.jpeg",
+        "alt": "Card 6",
+        "rotate": 15
+    },
+    {
+        "id": 7,
+        "src": "src/assets/images/card/07.jpeg",
+        "alt": "Card 7",
+        "rotate": -20
+    },
+    {
+        "id": 8,
+        "src": "src/assets/images/card/08.jpeg",
+        "alt": "Card 8",
+        "rotate": 20
+    }
+]

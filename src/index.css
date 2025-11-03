@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+}
+
+.list-items {
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.list-items::after {
+    content: "";
+    display: block;
+    width: 0%;
+    height: 1px;
+    background: #db1421;
+    transition: all 0.3s ease;
+    margin-top: 5px;
+}
+
+.list-items:hover::after {
+    width: 100%;
+    transform: translateX(2px);
+}
+
+*::selection {
+    background-color: rgba(219, 20, 33, 0.9);
+    color: #020202;
+}
+
+.deadpool-quotes::before {
+    content: "";
+    background-color: red;
+    width: 5px;
+    height: 8vw;
+    border: 1px solid transparent;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    display: inline-block;
+    position: absolute;
+    left: -5px;
+    top: 2.5vw;
+}
+
+/* Custom Cursor - Hidden default cursor */
+body {
+    cursor: none;
+}
